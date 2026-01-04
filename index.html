@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karri Naga Mahith Kumar – Data Science</title>
+
+<meta name="description" content="Data Science undergraduate with strong foundations in Python, SQL, machine learning, and data analysis.">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* =====================
+   APPLE DESIGN TOKENS
+===================== */
+:root {
+  --bg: #0b0b0f;
+  --text: #f5f5f7;
+  --muted: #a1a1a6;
+  --accent: #2997ff;
+}
+
+body.light {
+  --bg: #ffffff;
+  --text: #1d1d1f;
+  --muted: #6e6e73;
+}
+
+/* =====================
+   GLOBAL
+===================== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  transition: background .35s ease, color .35s ease;
+}
+
+/* =====================
+   NAV (SUBTLE)
+===================== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(0,0,0,.55);
+  backdrop-filter: blur(18px);
+}
+
+body.light header {
+  background: rgba(255,255,255,.7);
+}
+
+.nav {
+  max-width: 1000px;
+  margin: auto;
+  padding: 10px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.nav a:hover {
+  color: var(--text);
+}
+
+.toggle {
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* =====================
+   HERO
+===================== */
+.hero {
+  max-width: 760px;
+  margin: auto;
+  padding: 72px 18px 56px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5.5vw, 64px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 19px;
+  color: var(--muted);
+}
+
+.hero .links {
+  margin-top: 18px;
+}
+
+.hero .links a {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 15px;
+  margin: 0 12px;
+}
+
+/* =====================
+   SECTIONS (TIGHT)
+===================== */
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 56px 18px;
+}
+
+section h2 {
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 28px;
+}
+
+/* =====================
+   EDUCATION
+===================== */
+.edu p {
+  margin: 4px 0;
+  color: var(--muted);
+}
+
+/* =====================
+   SKILLS
+===================== */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 22px;
+}
+
+.skill h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.skill p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* =====================
+   PROJECTS (STORY)
+===================== */
+.project {
+  margin-bottom: 28px;
+}
+
+.project h3 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.project p {
+  color: var(--muted);
+  max-width: 760px;
+}
+
+/* =====================
+   LISTS
+===================== */
+ul {
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+  text-align: center;
+  padding: 40px 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* =====================
+   REVEAL (CONTROLLED)
+===================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <strong>Mahith</strong>
+    <div>
+      <span class="toggle" onclick="toggleTheme()">◐</span>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero reveal">
+  <h1>Karri Naga Mahith Kumar</h1>
+  <p>Data Science Undergraduate · Python · Machine Learning · SQL</p>
+
+  <div class="links">
+    <a href="mailto:k.mahith2006@gmail.com">Email</a>
+    <a href="https://github.com/Mahith-data" target="_blank">GitHub</a>
+    <a href="resume.pdf" target="_blank">Resume</a>
+  </div>
+</section>
+
+<section id="education" class="edu reveal">
+  <h2>Education</h2>
+  <p><strong>Bachelor of Technology – Computer Science and Engineering (Data Science)</strong></p>
+  <p>SRK Institute of Technology · 2023 – 2027 · Vijayawada</p>
+  <p>CGPA: 8.0 (Till 2nd Year)</p>
+</section>
+
+<section id="skills" class="reveal">
+  <h2>Technical Skills</h2>
+
+  <div class="skills">
+    <div class="skill">
+      <h3>Programming Languages</h3>
+      <p>Python, Java, C, SQL, JavaScript</p>
+    </div>
+    <div class="skill">
+      <h3>Data Science Libraries</h3>
+      <p>NumPy, Pandas, Matplotlib, Seaborn</p>
+    </div>
+    <div class="skill">
+      <h3>Databases</h3>
+      <p>MySQL, PostgreSQL, MongoDB</p>
+    </div>
+    <div class="skill">
+      <h3>Development Environments</h3>
+      <p>Visual Studio Code, Google Colab</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2>Academic Projects</h2>
+
+  <div class="project">
+    <h3>Real-Time Fraud Detection using Python</h3>
+    <p>
+      Developed a real-time fraud detection system using Python and Pandas.
+      Applied data preprocessing and machine learning techniques to identify
+      suspicious transactions through predictive modeling.
+    </p>
+  </div>
+
+  <div class="project">
+    <h3>Time Series Analysis and Forecasting for Stock Market</h3>
+    <p>
+      Performed time-series preprocessing and stationarity testing.
+      Implemented ARIMA and SARIMA models, compared results with
+      machine-learning approaches, and visualized forecasts using Matplotlib.
+    </p>
+  </div>
+
+  <div class="project">
+    <h3>Face Detection Using Python</h3>
+    <p>
+      Built a face detection application using OpenCV and Haar Cascade classifiers.
+      Enhanced detection accuracy through image preprocessing techniques.
+    </p>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Strengths</h2>
+  <ul>
+    <li>Strong communication and stakeholder interaction skills</li>
+    <li>Leadership and team-building abilities with effective decision-making</li>
+    <li>Quick learner with strong problem-solving skills</li>
+  </ul>
+</section>
+
+<section class="reveal">
+  <h2>Awards</h2>
+  <ul>
+    <li>3rd Place – 24 Hour Hackathon, VIT-AP University</li>
+    <li>1st Place – Visionary Expo, SRK Institute of Technology</li>
+  </ul>
+</section>
+
+<section class="reveal">
+  <h2>Certifications</h2>
+  <ul>
+    <li>Data Science for Engineers – NPTEL (8 Weeks)</li>
+    <li>Image Processing with OpenCV – BIST Technologies</li>
+    <li>Full Stack Web App Development – Python & PostgreSQL</li>
+  </ul>
+</section>
+
+<section class="reveal">
+  <h2>Languages</h2>
+  <p>English, Telugu, Hindi</p>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Karri Naga Mahith Kumar · +91 9912787999 · Vijayawada, Andhra Pradesh
+</footer>
+
+<script>
+function toggleTheme() {
+  document.body.classList.toggle('light');
+  localStorage.setItem(
+    'theme',
+    document.body.classList.contains('light') ? 'light' : 'dark'
+  );
+}
+if (localStorage.getItem('theme') === 'light') {
+  document.body.classList.add('light');
+}
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => e.isIntersecting && e.target.classList.add('show'));
+},{threshold:0.15});
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
